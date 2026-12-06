@@ -1,0 +1,66 @@
+# MIT License
+#
+# Copyright (C) 2026 The Little Hackers.  All rights reserved.
+#
+# Permission is hereby granted, free of charge, to any person obtaining
+# a copy of this software and associated documentation files (the
+# "Software"), to deal in the Software without restriction, including
+# without limitation the rights to use, copy, modify, merge, publish,
+# distribute, sublicense, and/or sell copies of the Software, and to
+# permit persons to whom the Software is furnished to do so, subject to
+# the following conditions:
+#
+# The above copyright notice and this permission notice shall be
+# included in all copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+# EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+# MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+# IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+# CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+# TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+# SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+[project]
+name = "thelittlehackers-oauth2-utils"
+version = "0.1.0"
+description = "A Python library for integrating Google and Apple sign-in using OAuth 2.0."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE.md"]
+authors = [
+    { name = "Daniel CAUNE", email = "daniel.caune@thelittlehackers.com" },
+]
+keywords = ["apple", "core", "google", "library", "oauth2"]
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "cryptography (>=46.0.7,<47.0.0)",
+    "google-api-python-client (>=2.197.0,<3.0.0)",
+    "loguru (>=0.7.3,<0.8.0)",
+    "pydantic (>=2.13.4,<3.0.0)",
+    "pyjwt (>=2.13.0,<3.0.0)",
+    "requests (>=2.34.2,<3.0.0)",
+    "thelittlehackers-core @ git+https://github.com/the-little-hackers/library_thelittlehackers-core_python.git",
+]
+dynamic = ["classifiers"]
+
+[project.urls]
+Repository = "https://github.com/the-little-hackers/library_oauth2-utils_python"
+
+[tool.poetry]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Topic :: Software Development :: Libraries",
+]
+packages = [{ include = "thelittlehackers", from = "src" }]
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.10.0"
+flake8 = "7.3.0"
+setuptools = "^78.1.1"
+
+[build-system]
+requires = ["poetry-core>=2.2.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
